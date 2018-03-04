@@ -1,2 +1,2 @@
-# Welcome to the MySQL wiki!   
-Here, some MySQL stuffs are published to support my daily work.
+# Welcome to the Work daily wiki!   
+Here, some stuffs are published to support my daily work.
