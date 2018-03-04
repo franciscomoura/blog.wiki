@@ -36,3 +36,6 @@ SELECT
   )`.
 
 Thats all!
+
+### References:
+1. http://www.mysqltutorial.org/mysql-functions/mysql-last_day/
