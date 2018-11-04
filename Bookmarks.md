@@ -9,3 +9,6 @@ Links to important things I consider
 [PostgreSQL Tutorial](http://www.postgresqltutorial.com)   
 [MySQL Tutorial](http://www.mysqltutorial.org)    
 [SQL Tutorial - from w3schools](https://www.w3schools.com/sql/default.asp)    
+
+## Books
+[20 Books Java Programmers Should Read in 2018](https://dzone.com/articles/20-books-java-programmers-should-read-in-2018)
