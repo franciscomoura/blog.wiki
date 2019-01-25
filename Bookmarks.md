@@ -18,3 +18,5 @@ Links to important things I consider
 * [**p6spy**](https://github.com/p6spy/p6spy): _P6Spy is a framework that enables database data to be seamlessly intercepted and logged with no code changes to the application._
 ## Mac OS X / macOS
 [Apple macOS command line](https://ss64.com/osx/)  
+#### Recursively remove .DS_Store files
+> `find . -name ‘*.DS_Store’ -type f -delete -print`
